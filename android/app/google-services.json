@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "433055700413",
+    "project_id": "jai12121-c205f",
+    "storage_bucket": "jai12121-c205f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433055700413:android:65cf900bea5b26f9c86ed4",
+        "android_client_info": {
+          "package_name": "com.company.jai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "433055700413-vomfhllp49opna7ui7quqrlrba9chqma.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClYYFbdN2QvV1EbBN8EIa9EOFOaT7Aj-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "433055700413-vomfhllp49opna7ui7quqrlrba9chqma.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
